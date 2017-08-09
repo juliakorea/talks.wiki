@@ -1,4 +1,5 @@
 프로그래밍 언어 줄리아 사용자를 위한 공간입니다
+https://julialang.org/
 
 ### 참여하기
 * juliakorea 페이스북 그룹
