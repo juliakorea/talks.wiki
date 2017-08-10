@@ -13,16 +13,12 @@
 
 
 ### 매뉴얼 (영어)
-* Julia Documentation
-  - https://docs.julialang.org/
+  - Julia Documentation https://docs.julialang.org/
 
 ### 커뮤니티 (영어)
-* discourse
-  - https://discourse.julialang.org/
-* slack
-  - https://slackinvite.malmaud.com/
-* github
-  - https://github.com/JuliaLang/julia
+  - discourse https://discourse.julialang.org/
+  - slack https://slackinvite.malmaud.com/
+  - github https://github.com/JuliaLang/julia
 
 ### 강의 영상 (영어)
   - 유투브 https://www.youtube.com/user/JuliaLanguage/playlists
