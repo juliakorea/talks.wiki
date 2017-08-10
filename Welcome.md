@@ -14,7 +14,7 @@
 
 ### 매뉴얼 (영어)
 * Julia Documentation
-  - https://docs.julialang.org/en/stable/
+  - https://docs.julialang.org/
 
 ### 커뮤니티 (영어)
 * discourse
@@ -23,3 +23,7 @@
   - https://slackinvite.malmaud.com/
 * github
   - https://github.com/JuliaLang/julia
+
+### 강의 영상 (영어)
+  - 유투브 https://www.youtube.com/user/JuliaLanguage/playlists
+  - 코세라 https://www.coursera.org/learn/julia-programming
