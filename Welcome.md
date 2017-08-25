@@ -23,3 +23,6 @@
 ### 강의 영상 (영어)
   - 유투브 https://www.youtube.com/user/JuliaLanguage/playlists
   - 코세라 https://www.coursera.org/learn/julia-programming
+
+### 커미터가 되는 길 (영어)
+  - Notes for Julia Contributors https://github.com/JuliaLang/julia/blob/master/CONTRIBUTING.md
