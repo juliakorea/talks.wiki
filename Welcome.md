@@ -10,7 +10,7 @@
 
 * 번역 프로젝트
   - 문서 번역 https://github.com/juliakorea/translate-doc
-  - 줄리아 홈 번역 프로젝트 https://www.transifex.com/julialang-i18n/julialang-web/
+  - 줄리아 홈 번역 https://www.transifex.com/julialang-i18n/julialang-web/
 
 
 ### 매뉴얼 (영어)
