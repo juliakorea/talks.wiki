@@ -13,8 +13,9 @@
   - 줄리아 홈 번역 https://www.transifex.com/julialang-i18n/julialang-web/
 
 
-### 매뉴얼 (영어)
-  - Julia Documentation https://docs.julialang.org/
+### 매뉴얼
+  - 줄리아 문서 https://juliakorea.github.io/ko/
+  - Julia Documentation (영어) https://docs.julialang.org/
 
 ### 커뮤니티 (영어)
   - discourse https://discourse.julialang.org/
