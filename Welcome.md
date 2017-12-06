@@ -9,8 +9,9 @@
   - 슬랙 가입하기 https://juliakorea-slack.herokuapp.com
 
 * 번역 프로젝트
-  - 문서 번역 https://github.com/juliakorea/translate-doc
-  - 줄리아 홈 번역 https://www.transifex.com/julialang-i18n/julialang-web/
+  - 문서 번역 https://github.com/juliakorea/translate-docㅌ
+  - 줄리아 홈 번역 https://github.com/juliakorea/translate-home
+  - 구) transifex https://www.transifex.com/julialang-i18n/julialang-web/
 
 
 ### 매뉴얼
