@@ -14,7 +14,8 @@
 
 ### 문서
   - 줄리아 문서 https://juliakorea.github.io/ko/
-  - [한글자료모음]
+  - [[한글자료모음]]
+  - [[개발환경]]
   - Julia Documentation (영어) https://docs.julialang.org/
 
 ### 커뮤니티 (영어)
