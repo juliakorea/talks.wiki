@@ -14,7 +14,7 @@ Julia Korea는 프로그래밍 언어 줄리아(https://julialang.org/) 한국 �
 
 ### 문서
   - 줄리아 문서 https://juliakorea.github.io/ko/
-  - [[한글자료모음]] [[머신러닝자료모음]]
+  - [[한글자료모음]], [[머신러닝자료모음]]
   - [[개발환경]]
   - [Julia v0.7.0 릴리즈 노트](https://github.com/juliakorea/translate-doc/wiki/NEWS)
   - Julia Documentation (영어) https://docs.julialang.org/
