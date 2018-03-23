@@ -1,4 +1,5 @@
 환영합니다
+
 Julia Korea는 프로그래밍 언어 줄리아(https://julialang.org/) 한국 사용자를 위한 공간입니다
 
 ### 참여하기
@@ -10,24 +11,26 @@ Julia Korea는 프로그래밍 언어 줄리아(https://julialang.org/) 한국 �
   - 슬랙 가입하기 https://juliakorea-slack.herokuapp.com
 
 * 번역 프로젝트
-  - 문서 번역 https://github.com/juliakorea/translate-doc
-  - 줄리아 홈 번역 https://github.com/juliakorea/translate-home
+  - latest 줄리아 문서  http://juliakorea.github.io/ko/latest/
+  - 줄리아 문서 번역 참여하기  https://github.com/juliakorea/translate-doc
+  - 줄리아 홈 번역 참여하기  https://github.com/juliakorea/translate-home
 
 ### 문서
   - 줄리아 문서 (번역 중) https://juliakorea.github.io/ko/
   - Julia: [[한글자료모음]], [[머신러닝자료모음]]
   - [[개발환경]]
-  - [Julia v0.7.0 릴리즈 노트](https://github.com/juliakorea/translate-doc/wiki/NEWS)
-  - Julia Documentation (영어) https://docs.julialang.org/
+  - [Julia v0.7.0 릴리즈 노트](http://juliakorea.github.io/ko/latest/NEWS/)
+  - Julia Documentation (영어)  https://docs.julialang.org/
 
 ### 커뮤니티 (영어)
-  - discourse https://discourse.julialang.org/
-  - slack https://slackinvite.malmaud.com/
-  - github https://github.com/JuliaLang/julia
+  - discourse  https://discourse.julialang.org/
+  - slack  https://slackinvite.malmaud.com/
+  - github  https://github.com/JuliaLang/julia
 
 ### 강의 영상 (영어)
-  - 유투브 https://www.youtube.com/user/JuliaLanguage/playlists
-  - 코세라 https://www.coursera.org/learn/julia-programming
+  - 유투브  https://www.youtube.com/user/JuliaLanguage/playlists
+  - 코세라  https://www.coursera.org/learn/julia-programming
 
 ### 커미터가 되는 길 (영어)
-  - Notes for Julia Contributors https://github.com/JuliaLang/julia/blob/master/CONTRIBUTING.md
+  - Notes for Julia Contributors  https://github.com/JuliaLang/julia/blob/master/CONTRIBUTING.md
+  - GSoC Project Ideas Page  https://julialang.org/soc/ideas-page.html
