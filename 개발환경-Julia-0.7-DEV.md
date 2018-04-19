@@ -1,3 +1,7 @@
+줄리아 개발환경
+ * [[개발환경]] Julia 0.6
+ * [[개발환경 Julia 0.7 DEV]]
+
 ### Juno IDE
   * Media.jl  `master`
   * Tokenize.jl  `master`
