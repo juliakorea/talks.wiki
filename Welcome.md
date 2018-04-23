@@ -11,9 +11,10 @@ Julia Korea는 프로그래밍 언어 줄리아(https://julialang.org/) 한국 �
   - 슬랙 가입하기 https://juliakorea-slack.herokuapp.com
 
 * 번역 프로젝트
-  - latest 줄리아 문서  http://juliakorea.github.io/ko/latest/
-  - 줄리아 문서 번역 참여하기  https://github.com/juliakorea/translate-doc
-  - 줄리아 홈 번역 참여하기  https://github.com/juliakorea/translate-home
+  - 줄리아 문서 - http://juliakorea.github.io/ko/latest/
+    - 줄리아 문서 번역 참여하기  https://github.com/juliakorea/translate-doc
+  - 줄리아 홈 - http://juliakorea.github.io/
+    - 줄리아 홈 번역 참여하기  https://github.com/juliakorea/translate-home
 
 ### 문서
   - Julia: [[한글자료모음]], [[머신러닝자료모음]], [[데이터시각화자료모음]]
