@@ -6,9 +6,17 @@ Julia Korea는 프로그래밍 언어 줄리아(https://julialang.org/) 한국 �
 * juliakorea 페이스북 그룹
   - https://www.facebook.com/groups/juliakorea/
 
-* juliakorea 슬랙
+* juliakorea 슬랙 (slack)
   - https://juliakorea.slack.com/
   - 슬랙 가입하기 https://juliakorea-slack.herokuapp.com
+
+* juliakorea/talks issues
+  - https://github.com/juliakorea/talks/issues/
+  - 페이스북은 코드 올리기 불편하므로 juliakorea/talks issues를 자유, 질문 게시판 처럼 사용해도 좋습니다.
+
+* Korea Julia User Group 밋업 (meetup)
+  - https://www.meetup.com/korean-julians/
+  - 오프 모임, 행사
 
 * 번역 프로젝트
   - 줄리아 문서 - http://juliakorea.github.io/ko/latest/
