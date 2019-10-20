@@ -9,6 +9,7 @@ Julia Korea는 프로그래밍 언어 줄리아(https://julialang.org/) 한국 �
 * juliakorea 슬랙 (slack)
   - https://juliakorea.slack.com/
   - 슬랙 가입하기 https://juliakorea-slack.herokuapp.com
+  - 슬랙(Slack)은 굉장히 많은 회사와 동아리 등의 집단에서 사용하고 있는 협업 메신저 도구입니다
 
 * juliakorea/talks issues
   - https://github.com/juliakorea/talks/issues/
