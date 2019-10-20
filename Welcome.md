@@ -14,7 +14,7 @@ Julia Korea는 프로그래밍 언어 줄리아(https://julialang.org/) 한국 �
 
 * juliakorea/talks issues
   - https://github.com/juliakorea/talks/issues/
-  - 페이스북은 코드 올리기 불편하므로 juliakorea/talks issues를 자유, 질문 게시판 처럼 사용해도 좋습니다.
+  - 페이스북은 코드 올리기 불편하므로 juliakorea/talks issues를 자유, 질문 게시판 처럼 사용해도 좋습니다
 
 * Korea Julia User Group 밋업 (meetup)
   - https://www.meetup.com/korean-julians/
