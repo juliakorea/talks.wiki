@@ -21,7 +21,7 @@ Julia Korea는 프로그래밍 언어 줄리아(https://julialang.org/) 한국 �
   - 오프 모임, 행사
 
 ### 문서
-  - Julia: [[한글자료모음]], [[개발환경]], [[머신러닝자료모음]], [[데이터시각화자료모음]]
+  - Julia: [[한글자료모음]], [[개발환경]]
   - Julia Documentation (영어)  https://docs.julialang.org/
 
   * 번역 프로젝트
