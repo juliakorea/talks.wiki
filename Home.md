@@ -1,1 +1,1 @@
-Welcome to the talks wiki!
+[[Welcome]] to the talks wiki!
