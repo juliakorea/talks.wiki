@@ -1,3 +1,5 @@
+Julia: [[Welcome]], [[한글자료모음]], [[개발환경]]
+
 환영합니다
 
 Julia Korea는 프로그래밍 언어 줄리아(https://julialang.org/) 한국 사용자를 위한 공간입니다
