@@ -43,4 +43,3 @@ Julia Korea는 프로그래밍 언어 줄리아(https://julialang.org/) 한국 �
 ### 커미터가 되는 길 (영어)
   - Notes for Julia Contributors  https://github.com/JuliaLang/julia/blob/master/CONTRIBUTING.md
   - Making a first Julia pull request  http://kshyatt.github.io/post/firstjuliapr/
-  - GSoC Project Ideas Page  https://julialang.org/soc/ideas-page.html
