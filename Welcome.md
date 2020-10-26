@@ -34,7 +34,7 @@ Julia Korea는 프로그래밍 언어 줄리아(https://julialang.org/) 한국 �
 
 ### 커뮤니티 (영어)
   - discourse  https://discourse.julialang.org/
-  - slack  https://slackinvite.malmaud.com/
+  - slack  https://julialang.org/slack/
 
 ### 강의 영상 (영어)
   - MIT Fall 2020 Introduction to Computational Thinking 🍀  https://computationalthinking.mit.edu/Fall20/
