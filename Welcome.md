@@ -40,7 +40,7 @@ Julia Korea는 프로그래밍 언어 줄리아(https://julialang.org/) 한국 �
 ### 강의 영상 (영어)
   - MIT Fall 2020 Introduction to Computational Thinking 🍀  https://computationalthinking.mit.edu/Fall20/
     - [[Grant Sanderson 강의 모음]]
-  - 유투브  https://www.youtube.com/user/JuliaLanguage/playlists
+  - The Julia Programming Language  https://www.youtube.com/user/JuliaLanguage/playlists
 
 ### 커미터가 되는 길 (영어)
   - Notes for Julia Contributors  https://github.com/JuliaLang/julia/blob/master/CONTRIBUTING.md
