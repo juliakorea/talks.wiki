@@ -41,6 +41,7 @@ Julia Korea는 프로그래밍 언어 줄리아(https://julialang.org/) 한국 �
   - slack  https://julialang.org/slack/
 
 ### 강의 영상 (영어)
+  - Learn Julia with us  https://github.com/JuliaGenderInclusive/learn-julia
   - MIT Fall 2020 Introduction to Computational Thinking 🍀  https://computationalthinking.mit.edu/Fall20/
     - [[Grant Sanderson 강의 모음]]
   - The Julia Programming Language  https://www.youtube.com/user/JuliaLanguage/playlists
