@@ -10,7 +10,7 @@ Julia Korea는 프로그래밍 언어 줄리아(https://julialang.org/) 한국 �
   - 커뮤니티 활동
   - [[페이스북 그룹 가입 처리]]
 
-* 디코.jl (Discord)
+* 디코.jl (Discord) 🍀
   - https://discord.gg/3rE2aAM9MF
 
 * 깃헙 (github) juliakorea/talks issues 🍀
