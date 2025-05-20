@@ -22,9 +22,9 @@ Julia Korea는 프로그래밍 언어 줄리아(https://julialang.org/) 한국 �
   - juliakorea 슬랙 가입하기 - [디코.jl Discord](https://discord.gg/3rE2aAM9MF) 또는 [깃헙 (github) juliakorea/talks issues](https://github.com/juliakorea/talks/issues?q=is%3Aissue) 에서 문의해 주세요
   - 슬랙은 많은 회사와 조직에서 사용하고 있는 협업 메신저 도구입니다
 
-* 밋업 (meetup) Korea Julia User Group 🍀
-  - https://www.meetup.com/korean-julians/
-  - 오프 모임, 행사
+* 밋업 (meetup) Korea Julia User Group
+  - Group not found 상태 ~~https://www.meetup.com/korean-julians/~~
+  - 관심 있는 분이 새로 파 주시고 알려주세요
 
 ### 문서
   - Julia: [[한글자료모음]] 🍀, [[개발환경]]
